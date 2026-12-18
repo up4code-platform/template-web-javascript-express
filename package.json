@@ -1,4 +1,5 @@
 {
+	"name": "clicker",
 	"type": "module",
 	"scripts": {
 		"start": "node app.js"
